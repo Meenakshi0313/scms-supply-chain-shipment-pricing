@@ -46,6 +46,8 @@ An interactive two-page dark-mode Power BI report analyzing Supply Chain Managem
 - **Lead Time & Visual Polish:** Filtered out anomalous negative lead times in measures, standardized white `Outside end` data labels on the Top 10 vendor lead-time chart, and configured clear active/inactive page navigation button states.
 
 ## Repository Structure
+
+```text
 ├── data/                                        # Source dataset files
 │   └── Raw_Data(in)
 ├── images/                                      # High-resolution dashboard screenshots
@@ -55,3 +57,4 @@ An interactive two-page dark-mode Power BI report analyzing Supply Chain Managem
 │   └── SCMS_Supply_Chain_Shipment_Pricing.pbix
 ├── LICENSE                                      # MIT License
 └── README.md                                    # Project documentation and overview
+```
