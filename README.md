@@ -47,9 +47,9 @@ An interactive two-page dark-mode Power BI report analyzing Supply Chain Managem
 
 ## Repository Structure
 ├── data/                                        # Source dataset files
-│   ├── Raw_Data(in)
+│   └── Raw_Data(in)
 ├── images/                                      # High-resolution dashboard screenshots
-│   ├── 01_executive_overview.png
+│   └──01_executive_overview.png
 │   └── 02_vendor_cost_analysis.png
 ├── power bi/                                    # Power BI Desktop report and data model
 │   └── SCMS_Supply_Chain_Shipment_Pricing.pbix
